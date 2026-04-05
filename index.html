@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="navbar">
+            <div class="circle1"></div>
+            <div class="circle2"></div>
+            <div class="circle3"></div>
+            <div class="logo">My MS Word</div>
+        </div>
+
+        <div class="sec_nav">
+            <button class="bold" onclick="boldText()"><b>Bold</b></button>
+            <button class="italic" onclick="italicText()"><i>italic</i></button>
+            <button class="small-font" onclick="smallFont()">-A</button>
+            <button class="large_font" onclick="largeFont()">+A</button>
+
+            <span>Color:</span>
+            <div class="colors">
+                <div class="dot" style="background:#e8285a" onmousedown="event.preventDefault(); clr('#e8285a',this)"></div>
+                <div class="dot" style="background:#8820cc" onmousedown="event.preventDefault(); clr('#8820cc',this)"></div>
+                <div class="dot" style="background:#1155dd" onmousedown="event.preventDefault(); clr('#1155dd',this)"></div>
+                <div class="dot" style="background:#118840" onmousedown="event.preventDefault(); clr('#118840',this)"></div>
+                <div class="dot" style="background:#1a0a10" onmousedown="event.preventDefault(); clr('#1a0a10',this)"></div>
+            </div>
+        </div>
+
+            <div class="text" contenteditable="true"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
